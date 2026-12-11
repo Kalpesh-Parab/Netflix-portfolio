@@ -12,10 +12,10 @@ const Hero = () => {
   const contentRef = useRef(null);
 
   const developerRoles = [
-    'FEATURE FILM // FULL-STACK ARCHITECT',
-    'ORIGINAL SERIES // AI & ML SPECIALIST',
-    'BLOCKBUSTER // DISTRIBUTED SYSTEMS',
-    'ACCLAIMED // ALGORITHMIC PROBLEM SOLVER',
+    'FEATURE FILM // FINANCE DATA SCIENTIST',
+    'ORIGINAL SERIES // AI & GENAI ENGINEER',
+    'BLOCKBUSTER // TREASURY & FP&A FORECASTING',
+    'ACCLAIMED // RAG, LANGCHAIN & POWER BI',
   ];
 
   useEffect(() => {
@@ -166,6 +166,7 @@ const Hero = () => {
 
   return (
     <section
+      id='home'
       ref={sectionRef}
       className='relative w-full h-screen bg-[#050505] overflow-hidden flex flex-col justify-between select-none cursor-none'
     >
@@ -190,7 +191,7 @@ const Hero = () => {
                 key={idx}
                 className='text-[14vw] font-black text-red-600 mx-8 uppercase tracking-tighter'
               >
-                {role} &bull;
+                {role} •
               </span>
             ))}
           </div>
@@ -217,17 +218,17 @@ const Hero = () => {
           <div className='inline-flex items-center gap-2.5 px-4 py-1.5 rounded bg-black/80 backdrop-blur-2xl border border-red-600/40 text-xs font-mono uppercase tracking-widest text-white shadow-2xl'>
             <span className='w-2 h-2 rounded-full bg-red-600 animate-ping'></span>
             <span className='text-red-500 font-bold tracking-wider'>
-              NETFLIX DEVELOPER SERIES
+              RUFIYEA CARASSCO ORIGINALS
             </span>
             <span className='text-white/40'>|</span>
-            <span className='text-white/80'>SEASONS 2024 - 2026</span>
+            <span className='text-white/80'>5+ YRS DATA & AI</span>
           </div>
           <div className='hidden md:flex items-center gap-2 text-xs font-mono text-white/50 tracking-wider'>
             <span className='px-2 py-0.5 border border-white/20 rounded bg-black/40'>
-              FULL-STACK 4K
+              FINANCE & GENAI 4K
             </span>
             <span className='px-2 py-0.5 border border-white/20 rounded bg-black/40'>
-              AI / ML CERTIFIED
+              PUNE, INDIA
             </span>
           </div>
         </div>
@@ -241,31 +242,31 @@ const Hero = () => {
                 TOP 1%
               </span>
               <span className='text-white/80 text-xs font-mono tracking-widest uppercase'>
-                Software Engineer & Problem Solver
+                AI Engineer & Finance Data Scientist
               </span>
             </div>
 
             <h1 className='hero-anim-item text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]'>
               RUFIYEA <br />
               <span className='text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-600 to-red-700 drop-shadow-[0_0_35px_rgba(220,38,38,0.5)]'>
-                DEV.ENGINE
+                CARASSCO.AI
               </span>
             </h1>
 
-            <div className='hero-anim-item flex items-center gap-3 text-xs font-mono text-red-400 font-bold'>
+            <div className='hero-anim-item flex flex-wrap items-center gap-2.5 text-xs font-mono text-red-400 font-bold'>
               <span className='px-2 py-0.5 bg-red-500/10 border border-red-500/30 rounded text-red-500'>
-                99.9% Uptime
+                -70% Manual Effort
               </span>
               <span className='text-white/40'>•</span>
-              <span>React • Node.js • PostgreSQL</span>
+              <span>Python • SQL • Power BI</span>
               <span className='text-white/40'>•</span>
-              <span className='text-white/70'>Docker & Cloud</span>
+              <span className='text-white/70'>GenAI, RAG & Forecasting</span>
             </div>
 
             <p className='hero-anim-item text-sm md:text-base text-white/80 font-light leading-relaxed max-w-md drop-shadow'>
-              Architecting robust full-stack systems, building scalable
-              multi-tenant SaaS platforms, and engineering cutting-edge AI
-              integrations.
+              Turning high-stakes finance, treasury, FP&A, and supply chain data
+              into predictive forecasts, RAG intelligence, and executive
+              clarity.
             </p>
 
             {/* Action Button Set */}
@@ -277,7 +278,7 @@ const Hero = () => {
                 <svg className='w-4 h-4 fill-current' viewBox='0 0 24 24'>
                   <path d='M8 5v14l11-7z' />
                 </svg>
-                View Projects
+                Explore Work
               </a>
               <a
                 href='#contact'
@@ -315,27 +316,27 @@ const Hero = () => {
 
                 {/* Netflix Series Tag */}
                 <div className='absolute top-6 left-6 z-30 px-3 py-1 bg-red-600 text-white font-mono text-[10px] font-bold tracking-widest rounded shadow-xl'>
-                  FEATURED DEV
+                  LEAD AI & DATA
                 </div>
 
                 <img
                   src={pictureImg}
-                  alt='Developer Portrait'
+                  alt='Rufiyea Carassco Portrait'
                   className='w-full h-[330px] md:h-[390px] object-cover rounded-xl filter contrast-125 brightness-105 group-hover:scale-[1.02] transition-transform duration-500'
                 />
               </div>
             </div>
           </div>
 
-          {/* Right Side: Technical Specs & Stack */}
+          {/* Right Side: Technical Specs & Credentials */}
           <div className='hero-anim-item lg:col-span-3 flex flex-col items-start lg:items-end space-y-4 text-left lg:text-right'>
             <div className='p-5 bg-black/80 backdrop-blur-2xl border border-white/15 rounded-xl shadow-2xl max-w-xs'>
               <h3 className='text-xs font-mono uppercase tracking-widest text-red-500 font-bold mb-2'>
-                Core Stack & Awards
+                Track Record & GenAI
               </h3>
               <p className='text-xs text-white/80 leading-relaxed font-light'>
-                Flipkart GRiD 7.0 Semi-Finalist, AlgoUniversity Tech Fellow,
-                GitHub Foundations Certified.
+                Maersk, Swire Shipping & Amazon alumni. ~20% forecast accuracy
+                gain & 12+ Gemini Pro GenAI builds.
               </p>
             </div>
           </div>
@@ -343,7 +344,7 @@ const Hero = () => {
 
         {/* Bottom Cinematic Ticker */}
         <div className='hero-anim-item flex items-center justify-between text-xs font-mono text-white/50 tracking-widest uppercase'>
-          <span>ENGINEERED FOR SCALABILITY</span>
+          <span>ENGINEERED FOR PRECISION & SCALE</span>
           <span>[ PORTFOLIO RELEASE v2.6 ]</span>
         </div>
       </div>
@@ -386,7 +387,7 @@ const Hero = () => {
           </a>
         </nav>
         <a
-          href='#hire'
+          href='#contact'
           className='px-5 py-2 rounded bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest transition-all duration-300 shadow-[0_0_20px_rgba(229,9,20,0.6)] hover:scale-105 active:scale-95'
         >
           Hire Me

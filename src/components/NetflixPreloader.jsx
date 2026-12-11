@@ -53,7 +53,7 @@ const MinimalPreloader = ({ onComplete }) => {
           className='text-2xl md:text-3xl font-black uppercase tracking-[0.3em] text-white'
           style={{ fontFamily: "'Bebas Neue', 'Impact', sans-serif" }}
         >
-          RUFIYEA
+          RUFIYEA CARASSCO
         </h1>
       </div>
     </div>

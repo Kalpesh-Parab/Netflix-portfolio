@@ -72,7 +72,7 @@ const About = () => {
             <span className='w-2 h-2 rounded-full bg-red-600 animate-ping'></span>
             <span className='text-red-500 font-bold'>EPISODE 01</span>
             <span className='text-white/40'>|</span>
-            <span>ABOUT THE ENGINEER</span>
+            <span>ABOUT THE LEAD</span>
           </div>
           <h2 className='text-4xl md:text-6xl font-black tracking-tighter text-white'>
             EPISODE SYNOPSIS <br />
@@ -109,33 +109,41 @@ const About = () => {
               <p className='text-lg md:text-xl font-medium text-white/90 leading-relaxed'>
                 I am{' '}
                 <span className='text-white font-bold drop-shadow'>
-                  Rufiyea
+                  Rufiyea Carassco
                 </span>
-                , a B.Tech student in Artificial Intelligence and Machine
-                Learning at Aditya Engineering College.
+                , a Pune-based AI Engineer and Finance Data Scientist with 5+
+                years of high-impact experience across global maritime,
+                logistics, and enterprise data powerhouses—including{' '}
+                <span className='text-white font-semibold'>
+                  A.P. Moller - Maersk
+                </span>
+                ,{' '}
+                <span className='text-white font-semibold'>Swire Shipping</span>
+                , and <span className='text-white font-semibold'>Amazon</span>.
               </p>
               <p className='text-sm md:text-base text-white/60 font-light leading-relaxed'>
-                My technical narrative bridges rigorous algorithmic
-                problem-solving with full-stack software architecture,
-                translating complex backend logic into seamless,
-                high-performance interfaces.
+                Backed by an MCA in Data Science from Ajeenkya D Y Patil
+                University and a B.Sc. in Computer Science from Christ College
+                Pune, I turn sprawling finance, treasury, FP&A, and supply chain
+                datasets into sharp predictive intelligence and scalable AI
+                products.
               </p>
             </div>
 
             <div className='pt-8 flex flex-wrap gap-2 relative z-10'>
               <span className='px-3.5 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-white/80'>
-                AI & ML
+                Finance & Treasury AI
               </span>
               <span className='px-3.5 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-white/80'>
-                Full-Stack Development
+                Predictive Forecasting
               </span>
               <span className='px-3.5 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-white/80'>
-                System Architecture
+                GenAI & RAG Systems
               </span>
             </div>
           </div>
 
-          {/* Card 2: Fellowships & Achievements (Span 5) */}
+          {/* Card 2: Impact, Career Arc & Credentials (Span 5) */}
           <div
             ref={addToRefs}
             className='md:col-span-5 p-8 md:p-12 bg-[#141414]/90 backdrop-blur-2xl border border-white/10 rounded-[2.5rem] shadow-2xl flex flex-col justify-between relative group hover:border-red-600/60 transition-all duration-500 overflow-hidden'
@@ -155,34 +163,37 @@ const About = () => {
 
             <div className='space-y-5 relative z-10'>
               <h3 className='text-xs font-mono uppercase tracking-widest text-red-500 font-bold'>
-                Milestones & Accolades
+                Blockbuster Impact & Credentials
               </h3>
               <ul className='space-y-3.5 text-sm text-white/80 font-light'>
                 <li className='flex items-start gap-2.5'>
-                  <span className='text-red-500 font-bold'>&#8250;</span>
+                  <span className='text-red-500 font-bold'>›</span>
                   <span>
-                    National Semi-Finalist in{' '}
-                    <strong className='text-white'>Flipkart GRiD 7.0</strong>{' '}
-                    competition.
+                    Slashed manual reporting effort by{' '}
+                    <strong className='text-white'>70%</strong> and lifted
+                    forecast accuracy by roughly{' '}
+                    <strong className='text-white'>20%</strong> across cash
+                    flow, liquidity, and budgeting models.
                   </span>
                 </li>
                 <li className='flex items-start gap-2.5'>
-                  <span className='text-red-500 font-bold'>&#8250;</span>
+                  <span className='text-red-500 font-bold'>›</span>
                   <span>
-                    Member of the elite{' '}
-                    <strong className='text-white'>
-                      AlgoUniversity Tech Fellowship
-                    </strong>{' '}
-                    for advanced data structures.
+                    Rose through data & AI roles at{' '}
+                    <strong className='text-white'>Maersk</strong>,{' '}
+                    <strong className='text-white'>Swire Shipping</strong>, and{' '}
+                    <strong className='text-white'>Amazon</strong> powering
+                    high-stakes decision-making.
                   </span>
                 </li>
                 <li className='flex items-start gap-2.5'>
-                  <span className='text-red-500 font-bold'>&#8250;</span>
+                  <span className='text-red-500 font-bold'>›</span>
                   <span>
-                    Certified{' '}
-                    <strong className='text-white'>GitHub Foundations</strong> &{' '}
+                    Built{' '}
+                    <strong className='text-white'>12+ hands-on GenAI</strong>{' '}
+                    apps with Gemini Pro alongside{' '}
                     <strong className='text-white'>
-                      AWS Certified AI Practitioner
+                      Project Management, Data Mining & Visualization
                     </strong>
                     .
                   </span>
@@ -191,7 +202,7 @@ const About = () => {
             </div>
 
             <div className='pt-6 font-mono text-xs text-white/40 relative z-10'>
-              // SEASON_01 HIGHLIGHTS
+              // SEASON_01 HIGHLIGHTS // PUNE, INDIA
             </div>
           </div>
 
@@ -211,22 +222,26 @@ const About = () => {
 
             <div className='space-y-2 text-left relative z-10'>
               <h3 className='text-xs font-mono uppercase tracking-widest text-red-500 font-bold'>
-                Production Tech Stack
+                Signature AI & Data Stack
               </h3>
               <p className='text-base md:text-lg font-semibold text-white'>
-                Equipped with industry-grade instruments for robust scaling.
+                Battle-tested tools for forecasting, BI storytelling, and
+                production GenAI.
               </p>
             </div>
 
             <div className='flex flex-wrap items-center gap-3 relative z-10'>
               {[
-                'React',
-                'Node.js',
-                'Express',
-                'PostgreSQL',
-                'MongoDB',
-                'Docker',
-                'JavaScript',
+                'Python',
+                'SQL',
+                'Power BI',
+                'Machine Learning',
+                'Time Series',
+                'LangChain',
+                'RAG',
+                'OpenAI APIs',
+                'Gemini Pro',
+                'ETL Pipelines',
               ].map((tech, idx) => (
                 <span
                   key={idx}
